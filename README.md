@@ -53,6 +53,7 @@ What it does:
 - Uses Google Translate in the background while hiding default Google UI
 - Remembers the selected language between visits (localStorage + cookie)
 - Supports reset back to English
+- Keeps the footer copyright year current: wrap the year in `<span data-copyright-year>2026</span>` and the static year stays as the fallback when JavaScript is off
 
 Include on pages:
 

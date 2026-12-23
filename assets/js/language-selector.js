@@ -785,7 +785,17 @@
   }
 
 
+  function updateCopyrightYear() {
+    var year = new Date().getFullYear();
+    var els = document.querySelectorAll('[data-copyright-year]');
+    for (var i = 0; i < els.length; i++) {
+      if (year > parseInt(els[i].textContent, 10)) els[i].textContent = year;
+    }
+  }
+
+
   function init() {
+    updateCopyrightYear();
     injectStyles();
     buildDOM();
     buildSuggested();
